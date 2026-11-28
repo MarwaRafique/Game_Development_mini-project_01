@@ -1,0 +1,21 @@
+CREDITS
+=======
+
+Third-party assets used in this project (Unity Asset Store):
+
+1.  3rd Person Controller + Fly Mode - by Vinicius Marques
+2.  Dry Trees - by DigitalAntichrist
+3.  European Forests - Realistic Trees - by MysticForge
+4.  Free Fence Pack - by GuruGames
+5.  Grass And Flowers Pack 1 - by Vladislav Pochezhertsev
+6.  Grass Flowers Pack Free - by Objective Environment
+7.  Low Poly Wooden House In The Snow - by Poly Ronin (https://www.polyronin.com/)
+8.  Mobile White Birch Tree - by Nature Library
+9.  Snow Mountain - by Svchost74
+10. Station v2 - by Rusik3Dmodels
+11. The Wood Cabin - by Studio Krokidana
+12. Wooden row boat - Game Asset - by Marpa Studio
+
+All of the above are used under the Unity Asset Store End User License Agreement.
+Made with Unity.
+Thanks to all the creators and publishers above.
